@@ -22,7 +22,7 @@ def createvectorstore(doctext):
 def response(query,doctext):
     vectorstore=createvectorstore(doctext)
     qabot=RetrievalQA.from_chain_type(
-        llm=ChatGoogleGenerativeAI(google_api_key="AIzaSyDU9AsXtVVf80zFxFO2gFoiaxhzJ5xNLWE",
+        llm=ChatGoogleGenerativeAI(google_api_key="Your API",
                                    model="gemini-2.0-flash",
                                    temperature=0,
                                    max_tokens=None,
